@@ -47,7 +47,7 @@ export default function About() {
                                         </a>
 
                                         <a
-                                            href="cv/CV_Breyner_Quilindo.pdf"
+                                            href="cv/CV_Nov_Breyner.pdf"
                                             download ="Breyner-Quilindo-CV.pdf"
                                             className="inline-flex items-center gap-2 px-4 py-2 bg-gray-700 hover:bg-gray-600 text-white text-sm rounded-lg transition-colors"
                                         >
